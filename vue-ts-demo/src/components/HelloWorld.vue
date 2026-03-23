@@ -15,8 +15,8 @@ const count = ref(0)
       <img :src="viteLogo" class="vite" alt="Vite logo" />
     </div>
     <div>
-      <h1>Get started</h1>
-      <p>Edit <code>src/App.vue</code> and save to test <code>HMR</code></p>
+      <h1>My First Vue App 🚀</h1>
+      <p>ฉันกำลังเรียน Vue + Vite 😎</p>
     </div>
     <button class="counter" @click="count++">Count is {{ count }}</button>
   </section>
